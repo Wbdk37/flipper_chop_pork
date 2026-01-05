@@ -1,0 +1,10 @@
+App(
+    appid="flipper_chop_pork",
+    name="World Boss Pork",
+    apptype=FlipperAppType.EXTERNAL,
+    entry_point="flipper_chop_pork_app",
+    stack_size=2 * 1024,
+    fap_category="Tools",
+    fap_description="Be a boss of your world",
+    fap_author="WorldBoss",
+)
